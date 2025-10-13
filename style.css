@@ -1,0 +1,242 @@
+/* Styling Dasar */
+:root {
+  --primary-color: #007bff; /* Biru */
+  --secondary-color: #28a745; /* Hijau */
+  --text-color: #333;
+  --bg-color: #f8f9fa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header & Navigasi */
+.main-header {
+  background: #fff;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav .btn-login {
+  color: var(--primary-color);
+}
+
+/* Tombol */
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp,
+.btn-login {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-whatsapp {
+  background-color: var(--secondary-color); /* Hijau */
+  color: white;
+  margin-left: 10px;
+}
+
+/* Pencarian (Hero) */
+.hero-search {
+  background: url("https://via.placeholder.com/1200x400/007bff/ffffff?text=Background+Rental+Mobil")
+    center/cover;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex-grow: 1;
+}
+
+/* Katalog Mobil (Grid) */
+.car-catalog h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.car-card {
+  background: rgb(0, 0, 0);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+}
+
+.car-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.car-info {
+  padding: 15px;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin: 10px 0;
+}
+
+/* Styling Booking Page (booking.php) */
+.booking-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.booking-summary {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.booking-form-container {
+  flex: 2;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.checkout-form input,
+.checkout-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+/* ... (Bagian CSS yang lain) ... */
+
+/* Pencarian (Hero) */
+.hero-search {
+  /* ... properti hero-search tetap sama ... */
+}
+
+.search-form {
+  /* Gunakan Flexbox untuk menjajarkan semua elemen dalam baris */
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 15px; /* Sedikit padding tambahan */
+  border-radius: 8px;
+  margin-top: 20px;
+  align-items: flex-end; /* Penting! Menyelaraskan item di bagian bawah */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Wadah untuk label dan input */
+.form-group {
+  display: flex;
+  flex-direction: column; /* Label di atas input */
+  flex-grow: 1;
+  min-width: 150px; /* Batasan lebar minimum */
+}
+
+.form-group label {
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #555; /* Warna teks yang tidak terlalu mencolok */
+  margin-bottom: 5px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%; /* Memastikan input mengisi penuh form-group */
+}
+
+/* Style khusus untuk tombol agar sejajar dengan input/select */
+.search-form .search-btn {
+  /* Tinggi total tombol harus menyesuaikan tinggi input ditambah tinggi label (sekitar 42px) */
+  padding: 10px 15px;
+  height: 42px;
+  flex-shrink: 0;
+}
