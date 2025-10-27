@@ -28,7 +28,7 @@ Alamat:<input type="text" name="alamat" size="25" maxlength="50">
             Hobi:
             <input type="checkbox" name="hobi1" value="Olahraga">Olahraga
             <input type="checkbox" name="hobi2" value="Musik">Musik
-            <input type="Checkbox" name="hobi3" value="Jalan-jalan">Jalan-jalan
+            <input type="checkbox" name="hobi3" value="Jalan-jalan">Jalan-jalan
         <p>
             <input type="submit" value="Kirim"><input type="Reset" value="Batal">
     </form>
