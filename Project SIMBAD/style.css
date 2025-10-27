@@ -101,6 +101,22 @@ body {
   margin-bottom: 30px;
 }
 
+/* Terapkan warna biru ke judul H1 di dalam hero-search */
+.hero-search h1 {
+  /* Gunakan variabel warna utama */
+  color: var(--primary-color);
+
+    255,
+    255,
+    255,
+    0.9
+  /* Background putih semi-transparan */
+  display: inline-block; /* Agar background hanya mencakup teks */
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
 .search-form {
   display: flex;
   gap: 10px;
@@ -131,7 +147,7 @@ body {
 }
 
 .car-card {
-  background: rgb(0, 0, 0);
+  background: rgb(255, 255, 255);
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   overflow: hidden;
@@ -240,3 +256,61 @@ body {
   height: 42px;
   flex-shrink: 0;
 }
+
+/* Filter Kelas Mobil */
+.car-class-filter {
+    text-align: center;
+    margin: 30px 0;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filter-btn {
+    background-color: #f1f1f1;
+    color: var(--text-color);
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    font-size: 0.9rem;
+}
+
+.filter-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Badge/Label Kelas di Kartu Mobil */
+.car-info h3 .badge {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-weight: normal;
+    margin-left: 5px;
+    color: white;
+}
+
+.badge.mpv, .badge.citycar {
+    background-color: var(--secondary-color); /* Hijau */
+}
+
+.badge.premium, .badge.suv, .badge.minibus {
+    background-color: #ffc107; /* Kuning/Gold */
+    color: #333;
+}
+
+.badge.luxury {
+    background-color: #dc3545; /* Merah Marun */
+}
+
+/* ... (Lanjutan Kode CSS Lainnya) ... */

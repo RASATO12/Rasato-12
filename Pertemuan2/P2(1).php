@@ -1,0 +1,19 @@
+<html>
+
+<head>
+    <title>>Contoh 02</title>
+</head>
+
+<body bgcolor="#00CCFF" text="#FF0000">
+    <p>Ini adalah contoh penggunaan formating TAG dalam HTML<br />
+        masing-masing TAG memiliki atribut masing-masing<br />
+    </p>
+    <font color="#000000">ini juga termasuk contoh penggunaan
+        formating TAG<br /></font>
+    <h1>
+        <marquee width="50%" bgcolor="#000099"
+            ini juga salah satu penggunaan TAG</marquee>
+    </h1>
+</body>
+
+</html>

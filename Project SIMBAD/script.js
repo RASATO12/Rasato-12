@@ -63,4 +63,35 @@ document.addEventListener("DOMContentLoaded", function () {
       // Di sini, PHP akan memproses pembayaran dan menyimpan data ke DB
     });
   }
+
+  // **Fitur Filter Kelas Mobil**
+  const filterContainer = document.getElementById("car-class-filter");
+  const carCards = document.querySelectorAll(".car-card");
+
+  if (filterContainer) {
+    filterContainer.addEventListener("click", function (e) {
+      if (e.target.classList.contains("filter-btn")) {
+        const selectedClass = e.target.getAttribute("data-class");
+
+        // 1. Kelola Tombol Aktif
+        filterContainer.querySelectorAll(".filter-btn").forEach((btn) => {
+          btn.classList.remove("active");
+        });
+        e.target.classList.add("active");
+
+        // 2. Filter Kartu Mobil
+        carCards.forEach((card) => {
+          const carClass = card.getAttribute("data-class");
+
+          if (selectedClass === "all" || carClass === selectedClass) {
+            card.style.display = "block"; // Tampilkan
+          } else {
+            card.style.display = "none"; // Sembunyikan
+          }
+        });
+      }
+    });
+  }
+
+  // ... (Lanjutan Kode JS lainnya) ...
 });
